@@ -1,0 +1,144 @@
+# Project To-Do List Template
+
+> **Copy this file to `docs/to-do.md` and customize for your project.**
+>
+> The `/start` command reads phase headers from this file to create
+> git worktrees and branches for parallel development.
+
+---
+
+**Last Updated:** YYYY-MM-DD
+**Project Status:** Phase N - Name (X% complete)
+
+## Project Overview
+
+[Brief description of the project and current status]
+
+---
+
+## Phase 0: Foundation
+
+**Description:** Initial project setup and foundation work.
+
+- [x] Initialize git repository
+- [x] Create directory structure
+- [x] Set up development environment
+- [x] Create initial documentation
+- [ ] Configure linters and formatters
+
+---
+
+## Phase 1: Core Features
+
+**Description:** Implement the main functionality of the project.
+
+### Component 1
+- [ ] Implement feature A
+- [ ] Add configuration for feature A
+- [ ] Document feature A
+
+### Component 2
+- [ ] Implement feature B
+- [ ] Add error handling
+- [ ] Create API endpoints
+
+---
+
+## Phase 2: Integration
+
+**Description:** Connect external services and data sources.
+
+- [ ] Integrate with external API
+- [ ] Add authentication/authorization
+- [ ] Implement data synchronization
+- [ ] Handle error scenarios
+
+---
+
+## Phase 3: User Interface
+
+**Description:** Build user-facing components.
+
+- [ ] Create dashboard layout
+- [ ] Implement settings page
+- [ ] Add real-time status display
+- [ ] Ensure accessibility (WCAG 2.1 AA)
+
+---
+
+## Phase 4: Testing
+
+**Description:** Comprehensive test coverage.
+
+- [ ] Write unit tests for core components
+- [ ] Create integration tests
+- [ ] Add end-to-end tests
+- [ ] Set up CI test pipeline
+
+---
+
+## Phase 5: Documentation
+
+**Description:** User and developer documentation.
+
+- [ ] Write installation guide
+- [ ] Create usage documentation
+- [ ] Document API endpoints
+- [ ] Add troubleshooting guide
+
+---
+
+## Phase 6: Polish & Release
+
+**Description:** Final preparation for release.
+
+- [ ] Performance optimization
+- [ ] Security audit
+- [ ] Code review cleanup
+- [ ] Prepare release notes
+- [ ] Create v1.0.0 release
+
+---
+
+## Future Enhancements
+
+**Description:** Ideas for future versions (not part of v1.0).
+
+- [ ] Feature idea 1
+- [ ] Feature idea 2
+- [ ] Performance improvement ideas
+
+---
+
+## Notes
+
+[Important context, known issues, blockers, or decisions that affect the roadmap]
+
+---
+
+## Format Guidelines
+
+### Phase Headers
+
+Phases MUST use this exact format for `/start` to detect them:
+
+```markdown
+## Phase N: Name
+```
+
+Where:
+- `N` is an integer (0, 1, 2, etc.)
+- `Name` is a descriptive title
+
+### Task Tracking
+
+Use checkboxes to track progress:
+- `- [ ]` = Pending task
+- `- [x]` = Completed task
+
+### Priority Markers (Optional)
+
+Use markers to indicate priority:
+- `**[BLOCKING]**` = Must complete before other work
+- `**[CRITICAL]**` = High priority, core functionality
+- `**[DEBT]**` = Technical debt to address
